@@ -1,0 +1,63 @@
+.bgimg{
+    background-image: url(./img1.jpg);
+     background-blend-mode: multiply; 
+
+    background-position: center center;
+    background-size: cover;
+    width:100%;
+    min-height: 100vh;
+    background-repeat: no-repeat;
+}
+.item{
+    margin-right: 50px;
+    display: flex;
+}
+.adv{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size:20px;
+    padding-top: 400px;
+    padding-left: 50px;
+    text-shadow: 2px 2px 2px rgb(53, 44, 44);
+}
+.package{
+    background-color: white;
+    width: 100%;
+    height:500px;
+}
+.head{
+    color: rgb(40, 39, 39);
+    text-align: center;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    text-shadow: 2px 2px 2px rgb(69, 62, 62);
+}
+
+.card{
+    float: left;
+    margin: 30px;
+}
+.bgimg2{
+    width: 100%;
+    height: 90vh;
+    background-image: url(./img2.jpg);
+    background-color: rgba(255,255,255,0.4);
+    background-blend-mode: lighten;
+    background-size: cover;
+}
+.about{
+    margin-top: 0;
+    height: 300px;
+    background-size: cover;
+    background-color: rgb(255, 255, 255);
+}
+.form{
+    padding-left: 450px;
+}
+.btn{
+    margin-left: 120px;
+}
+#contact{
+    background-color: antiquewhite;
+}
+.display{
+    padding-left: 60px;
+}
